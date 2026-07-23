@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="system_top" Register="18" Lut="86" Bsram="8" T_Register="795(18)" T_Alu="351(0)" T_Lut="1469(86)" T_Bsram="10(8)">
+ <SubModule name="u_uart" Register="22" Lut="40" T_Register="22(22)" T_Lut="40(40)"/>
+ <SubModule name="u_uart_tx" Register="22" Lut="31" T_Register="22(22)" T_Lut="31(31)"/>
+ <SubModule name="u_loader" Register="159" Alu="37" Lut="79" T_Register="159(159)" T_Alu="37(37)" T_Lut="79(79)"/>
+ <SubModule name="u_picorv32" Register="574" Alu="314" Lut="1233" Bsram="2" T_Register="574(574)" T_Alu="314(314)" T_Lut="1233(1233)" T_Bsram="2(2)"/>
+</Module>

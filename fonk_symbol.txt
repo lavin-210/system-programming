@@ -1,0 +1,10 @@
+Sembol          | Adres      | Tip       
+---------------------------------------------
+buton_kontrol_dongusu | 0x00000000 | GLOBAL    
+led_sifirla     | 0x00000018 | LOCAL     
+buton_basilma_bekle | 0x0000001C | LOCAL     
+tx_delay_out    | 0x00000034 | LOCAL     
+tx_delay_in     | 0x00000038 | LOCAL     
+buton_birakma_bekle | 0x00000048 | LOCAL     
+debounce_out    | 0x00000054 | LOCAL     
+debounce_in     | 0x00000058 | LOCAL     
